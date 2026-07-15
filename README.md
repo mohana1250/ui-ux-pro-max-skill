@@ -338,6 +338,16 @@ uipro uninstall --ai claude # Remove specific platform
 uipro uninstall --global    # Remove from global install
 ```
 
+### Optional: 21st.dev Magic MCP Server
+
+This repo includes a project-scoped [`.mcp.json`](.mcp.json) for the [21st.dev Magic](https://21st.dev/magic) MCP server, which generates production-ready UI components from natural-language prompts (`/ui a pricing table with three tiers`). Export your API key and Claude Code picks it up automatically:
+
+```bash
+export TWENTY_FIRST_API_KEY="your-api-key"   # get one at https://21st.dev/magic/console
+```
+
+See [docs/magic-mcp-setup.md](docs/magic-mcp-setup.md) for setup in Cursor, Windsurf, Cline, and VS Code, plus how to combine Magic with this skill's design-system search.
+
 ## Prerequisites
 
 Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls).
